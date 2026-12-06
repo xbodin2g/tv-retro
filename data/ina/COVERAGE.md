@@ -1,6 +1,6 @@
 # 🏛️ Couverture de la moisson INA
 
-_Généré le 2026-12-06 à 00:46:44 — parser v10 · fetch=auto_
+_Généré le 2026-12-06 à 01:57:48 — parser v10 · fetch=auto_
 
 > **A ∪ B** : le nom de l'émission est tantôt dans le titre propre, tantôt dans la colonne
 > Titre programme, tantôt les deux. On cumule ; l'appartenance est acceptée si l'un ou l'autre correspond.
@@ -33,7 +33,7 @@ _Généré le 2026-12-06 à 00:46:44 — parser v10 · fetch=auto_
 | Vitamine | TF1 | 1983→1987 | A,B | 0 | 722 | 588 | 134 | 722 | 0 | 100.0 % |
 | Youpi ! L'école est finie | La Cinq | 1987→1992 | A | 5 | 1 | 0 | 1 | 1 | 0 | 100.0 % |
 | Ça cartoon | Canal+ | 1986→1999 | A | 8 | 689 | 9 | 680 | 689 | 0 | 100.0 % |
-| Canaille Peluche | Canal+ | 1986→1993 | — | 8 | 0 | 0 | 0 | 0 | 0 | 0.0 % |
+| Canaille Peluche | Canal+ | 1986→1993 | A | 8 | 0 | 0 | 0 | 0 | 0 | 0.0 % |
 | Club Dorothée | TF1 | 1987→1997 | A,B | 1 | 5182 | 4048 | 1134 | 5182 | 0 | 100.0 % |
 | Croque-Vacances | TF1 | 1981→1987 | A,B | 0 | 1454 | 926 | 528 | 1326 | 128 | 91.2 % |
 | Debout les enfants | FR3 | 1987→1994 | — | 8 | 0 | 0 | 0 | 0 | 0 | 0.0 % |
