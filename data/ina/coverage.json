@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:23:24.582669",
+  "generated_at": "2026-12-06T00:46:44.491161",
   "parser_version": 10,
   "global_avg": 291,
   "fetch_mode": "auto",
@@ -6465,7 +6465,7 @@
       "priority": 2,
       "from": 1986,
       "to": 1999,
-      "harvested_at": "2026-11-21T14:38:39.424123",
+      "harvested_at": "2026-12-06T00:26:02.785432",
       "methods": [
         "A"
       ],
@@ -7214,14 +7214,14 @@
         {
           "year": 1997,
           "indexed": 123,
-          "cached": 15,
-          "current": 15,
+          "cached": 123,
+          "current": 123,
           "outdated": 0,
-          "with_elements": 3,
-          "empty": 120,
-          "remaining": 108,
-          "elements": 3,
-          "days": 3,
+          "with_elements": 14,
+          "empty": 109,
+          "remaining": 0,
+          "elements": 14,
+          "days": 14,
           "known": 3,
           "need": 120,
           "via": {
@@ -7230,36 +7230,23 @@
           "match": {
             "both": 123
           },
-          "sample": [
-            "TV_525757.001",
-            "TV_525946.001",
-            "TV_529165.001",
-            "TV_529368.001",
-            "TV_532195.001",
-            "TV_535958.001",
-            "TV_538914.001",
-            "TV_539109.001",
-            "TV_544377.001",
-            "TV_545344.001",
-            "TV_549288.001",
-            "TV_549726.001"
-          ],
+          "sample": [],
           "works": 1,
-          "coverage": 12.2,
+          "coverage": 100.0,
           "virgin": false,
           "estimate": 0
         },
         {
           "year": 1998,
           "indexed": 83,
-          "cached": 0,
-          "current": 0,
+          "cached": 83,
+          "current": 83,
           "outdated": 0,
-          "with_elements": 0,
-          "empty": 83,
-          "remaining": 83,
-          "elements": 0,
-          "days": 0,
+          "with_elements": 2,
+          "empty": 81,
+          "remaining": 0,
+          "elements": 2,
+          "days": 2,
           "known": 0,
           "need": 83,
           "via": {
@@ -7268,36 +7255,23 @@
           "match": {
             "both": 83
           },
-          "sample": [
-            "TV_757886.001",
-            "TV_758574.001",
-            "TV_760649.001",
-            "TV_762468.001",
-            "TV_768582.001",
-            "TV_771809.001",
-            "TV_774880.001",
-            "TV_779710.001",
-            "TV_782261.001",
-            "TV_784971.001",
-            "TV_785236.001",
-            "TV_790983.001"
-          ],
+          "sample": [],
           "works": 0,
-          "coverage": 0.0,
+          "coverage": 100.0,
           "virgin": false,
           "estimate": 0
         },
         {
           "year": 1999,
           "indexed": 89,
-          "cached": 0,
-          "current": 0,
+          "cached": 89,
+          "current": 89,
           "outdated": 0,
-          "with_elements": 0,
-          "empty": 89,
-          "remaining": 89,
-          "elements": 0,
-          "days": 0,
+          "with_elements": 1,
+          "empty": 88,
+          "remaining": 0,
+          "elements": 1,
+          "days": 1,
           "known": 0,
           "need": 89,
           "via": {
@@ -7306,39 +7280,26 @@
           "match": {
             "both": 89
           },
-          "sample": [
-            "TV_1020099.001",
-            "TV_1022425.001",
-            "TV_1025602.001",
-            "TV_1025214.001",
-            "TV_1032953.001",
-            "TV_1033273.001",
-            "TV_1035705.001",
-            "TV_1036569.001",
-            "TV_1041936.001",
-            "TV_1043615.001",
-            "TV_1048619.001",
-            "TV_1049730.001"
-          ],
+          "sample": [],
           "works": 0,
-          "coverage": 0.0,
+          "coverage": 100.0,
           "virgin": false,
           "estimate": 0
         }
       ],
       "totals": {
         "indexed": 689,
-        "cached": 409,
-        "current": 409,
+        "cached": 689,
+        "current": 689,
         "outdated": 0,
-        "with_elements": 11,
-        "empty": 678,
-        "remaining": 280,
-        "elements": 12,
-        "days": 9,
+        "with_elements": 25,
+        "empty": 664,
+        "remaining": 0,
+        "elements": 26,
+        "days": 23,
         "known": 9,
         "need": 680,
-        "coverage": 59.4,
+        "coverage": 100.0,
         "works": 3,
         "virgin": 8,
         "estimate": 912
@@ -14953,44 +14914,26 @@
   ],
   "totals": {
     "indexed": 29347,
-    "cached": 28909,
-    "current": 28909,
+    "cached": 29189,
+    "current": 29189,
     "outdated": 0,
-    "with_elements": 25947,
-    "empty": 3400,
-    "remaining": 438,
-    "elements": 41738,
-    "days": 8373,
+    "with_elements": 25961,
+    "empty": 3386,
+    "remaining": 158,
+    "elements": 41752,
+    "days": 8387,
     "known": 21016,
     "need": 8331,
-    "coverage": 98.5,
+    "coverage": 99.5,
     "works": 2718,
     "virgin": 209,
     "estimate": 53830
   },
   "queue": [
     {
-      "program": "Ça cartoon",
-      "year": 1997,
-      "remaining": 108,
-      "virgin": false
-    },
-    {
       "program": "Croque-Vacances",
       "year": 1987,
       "remaining": 107,
-      "virgin": false
-    },
-    {
-      "program": "Ça cartoon",
-      "year": 1999,
-      "remaining": 89,
-      "virgin": false
-    },
-    {
-      "program": "Ça cartoon",
-      "year": 1998,
-      "remaining": 83,
       "virgin": false
     },
     {
@@ -16487,13 +16430,13 @@
     "advice": [
       "2 émission(s) sans chaîne : méthode B inactive. Renseigne-la dans 🎯 Cibles.",
       "21016 entrée(s) portent déjà leur œuvre depuis la liste : aucune fiche à télécharger. La moisson est acquise dans data/ina/listings/.",
-      "695 notice(s) en prose : œuvres citées extraites au niveau émission, pas au niveau jour.",
+      "720 notice(s) en prose : œuvres citées extraites au niveau émission, pas au niveau jour.",
       "209 couple(s) jamais indexés — ≈ 53830 entrées estimées."
     ],
     "outdated": 0,
     "virgin": 209,
     "known": 21016,
-    "prose": 695,
+    "prose": 720,
     "orphans": 1
   }
 }
