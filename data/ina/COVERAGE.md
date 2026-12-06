@@ -1,6 +1,6 @@
 # 🏛️ Couverture de la moisson INA
 
-_Généré le 2026-12-06 à 01:57:48 — parser v10 · fetch=auto_
+_Généré le 2026-12-06 à 02:12:32 — parser v10 · fetch=auto_
 
 > **A ∪ B** : le nom de l'émission est tantôt dans le titre propre, tantôt dans la colonne
 > Titre programme, tantôt les deux. On cumule ; l'appartenance est acceptée si l'un ou l'autre correspond.
@@ -13,9 +13,9 @@ _Généré le 2026-12-06 à 01:57:48 — parser v10 · fetch=auto_
 
 ## Total
 
-- Jamais indexés : **209** (≈ 53830)
-- Entrées : **29347** · Connues sans téléchargement : **21016**
-- À télécharger : **8331** · En cache : **29189** (99.5 %)
+- Jamais indexés : **206** (≈ 50697)
+- Entrées : **29523** · Connues sans téléchargement : **21016**
+- À télécharger : **8507** · En cache : **29365** (99.5 %)
 - Œuvres distinctes : **2718** · Reste : **158**
 
 ## Par émission
@@ -40,7 +40,7 @@ _Généré le 2026-12-06 à 01:57:48 — parser v10 · fetch=auto_
 | Discopuce | Antenne 2 | 1978→1987 | A | 1 | 250 | 1 | 249 | 250 | 0 | 100.0 % |
 | Disney Club | TF1 | 1990→1996 | — | 7 | 0 | 0 | 0 | 0 | 0 | 0.0 % |
 | Disney Parade | TF1 | 1989→1998 | — | 10 | 0 | 0 | 0 | 0 | 0 | 0.0 % |
-| Décode pas Bunny | Canal+ | 1990→1996 | — | 7 | 0 | 0 | 0 | 0 | 0 | 0.0 % |
+| Décode pas Bunny | Canal+ | 1990→1996 | A | 4 | 176 | 0 | 176 | 176 | 0 | 100.0 % |
 | ERIC ET COMPAGNIE | Antenne 2 | 1989→1990 | A | 0 | 131 | 41 | 90 | 131 | 0 | 100.0 % |
 | ERIC ET TOI ET MOI | Antenne 2 | 1990→1991 | A | 0 | 189 | 49 | 140 | 189 | 0 | 100.0 % |
 | FR3 jeunesse | — | 1970→1999 | — | 30 | 0 | 0 | 0 | 0 | 0 | 0.0 % |
@@ -248,9 +248,9 @@ _Généré le 2026-12-06 à 01:57:48 — parser v10 · fetch=auto_
 | 1991 | jamais indexé | 0 | — | 0 | 0 | 0 | 0 | 0 |
 | 1992 | jamais indexé | 0 | — | 0 | 0 | 0 | 0 | 0 |
 | 1993 | jamais indexé | 0 | — | 0 | 0 | 0 | 0 | 0 |
-| 1994 | jamais indexé | 0 | — | 0 | 0 | 0 | 0 | 0 |
-| 1995 | jamais indexé | 0 | — | 0 | 0 | 0 | 0 | 0 |
-| 1996 | jamais indexé | 0 | — | 0 | 0 | 0 | 0 | 0 |
+| 1994 | complet | 1 | A:1 | 0 | 1 | 1 | 0 | 0 |
+| 1995 | complet | 93 | A:93 | 0 | 93 | 93 | 0 | 0 |
+| 1996 | complet | 82 | A:82 | 0 | 82 | 82 | 0 | 0 |
 
 ### ERIC ET COMPAGNIE · Antenne 2
 

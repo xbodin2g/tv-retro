@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T01:57:48.852373",
+  "generated_at": "2026-12-06T02:12:32.489731",
   "parser_version": 10,
-  "global_avg": 291,
+  "global_avg": 283,
   "fetch_mode": "auto",
   "programs": [
     {
@@ -2036,7 +2036,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1986,
@@ -2057,7 +2057,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1987,
@@ -2078,7 +2078,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1988,
@@ -2099,7 +2099,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1989,
@@ -2120,7 +2120,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1990,
@@ -2141,7 +2141,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1991,
@@ -2162,7 +2162,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1992,
@@ -2183,7 +2183,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1993,
@@ -2204,7 +2204,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         }
       ],
       "totals": {
@@ -2222,7 +2222,7 @@
         "coverage": 0.0,
         "works": 0,
         "virgin": 9,
-        "estimate": 2619
+        "estimate": 2547
       }
     },
     {
@@ -5091,7 +5091,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1987,
@@ -5112,7 +5112,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1988,
@@ -5133,7 +5133,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1989,
@@ -5154,7 +5154,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1990,
@@ -5175,7 +5175,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1991,
@@ -5196,7 +5196,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         }
       ],
       "totals": {
@@ -5214,7 +5214,7 @@
         "coverage": 0.0,
         "works": 0,
         "virgin": 6,
-        "estimate": 1746
+        "estimate": 1698
       }
     },
     {
@@ -7755,7 +7755,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1987,
@@ -7776,7 +7776,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1988,
@@ -7797,7 +7797,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1989,
@@ -7818,7 +7818,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1990,
@@ -7839,7 +7839,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1991,
@@ -7860,7 +7860,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1992,
@@ -7881,7 +7881,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1993,
@@ -7902,7 +7902,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         }
       ],
       "totals": {
@@ -7920,7 +7920,7 @@
         "coverage": 0.0,
         "works": 0,
         "virgin": 8,
-        "estimate": 2328
+        "estimate": 2264
       }
     },
     {
@@ -7930,10 +7930,287 @@
       "priority": 3,
       "from": 1990,
       "to": 1996,
-      "harvested_at": "",
-      "methods": [],
-      "discovery": [],
-      "year_profile": {},
+      "harvested_at": "2026-12-06T01:59:36.657839",
+      "methods": [
+        "A"
+      ],
+      "discovery": [
+        {
+          "method": "B/ch=Canal+",
+          "letter": "B",
+          "url": "https://catalogue.ina.fr/docListe/TV-RADIO/?base_label=TVNAT&sujets_filter=Sujet&ch=Canal%2B&tiprog=D%C3%A9code+pas+Bunny&bool_operator=AND&tri=score1&nbLignes=500",
+          "found": 0,
+          "total": null,
+          "note": "",
+          "by_programme": 0,
+          "by_title": 0,
+          "by_both": 0,
+          "works_known": 0,
+          "listings": 0,
+          "mothers": 0,
+          "columns": {}
+        },
+        {
+          "method": "B/ch=Canal+/q",
+          "letter": "B",
+          "url": "https://catalogue.ina.fr/docListe/TV-RADIO/?base_label=TVNAT&sujets_filter=Sujet&ch=Canal%2B&tiprog=%22D%C3%A9code+pas+Bunny%22&bool_operator=AND&tri=score1&nbLignes=500",
+          "found": 0,
+          "total": null,
+          "note": "",
+          "by_programme": 0,
+          "by_title": 0,
+          "by_both": 0,
+          "works_known": 0,
+          "listings": 0,
+          "mothers": 0,
+          "columns": {}
+        },
+        {
+          "method": "A/global/v0",
+          "letter": "A",
+          "url": "https://catalogue.ina.fr/docListe/TV-RADIO?sujets_filter=Sujet&bool_operator=AND&nbLignes=500&base_label=TVNAT&tiprog=D%C3%A9code+pas+Bunny&ti=D%C3%A9code+pas+Bunny",
+          "found": 482,
+          "total": 482,
+          "note": "complet",
+          "by_programme": 0,
+          "by_title": 0,
+          "by_both": 482,
+          "works_known": 0,
+          "listings": 0,
+          "mothers": 482,
+          "columns": {
+            "chaine": 1,
+            "date": 2,
+            "start": 3,
+            "duration": 4,
+            "title": 5,
+            "collection": 6,
+            "programme": 7,
+            "genre": 8
+          }
+        },
+        {
+          "method": "A/1990/v0",
+          "letter": "A",
+          "url": "https://catalogue.ina.fr/docListe/TV-RADIO?sujets_filter=Sujet&bool_operator=AND&nbLignes=500&base_label=TVNAT&tiprog=D%C3%A9code+pas+Bunny&ti=1990",
+          "found": 0,
+          "total": null,
+          "note": "",
+          "by_programme": 0,
+          "by_title": 0,
+          "by_both": 0,
+          "works_known": 0,
+          "listings": 0,
+          "mothers": 0,
+          "columns": {}
+        },
+        {
+          "method": "A/1990/v2",
+          "letter": "A",
+          "url": "https://catalogue.ina.fr/docListe/TV-RADIO?sujets_filter=Sujet&bool_operator=AND&nbLignes=500&base_label=TVNAT&ti=D%C3%A9code+pas+Bunny+1990",
+          "found": 0,
+          "total": null,
+          "note": "",
+          "by_programme": 0,
+          "by_title": 0,
+          "by_both": 0,
+          "works_known": 0,
+          "listings": 0,
+          "mothers": 0,
+          "columns": {}
+        },
+        {
+          "method": "A/1991/v0",
+          "letter": "A",
+          "url": "https://catalogue.ina.fr/docListe/TV-RADIO?sujets_filter=Sujet&bool_operator=AND&nbLignes=500&base_label=TVNAT&tiprog=D%C3%A9code+pas+Bunny&ti=1991",
+          "found": 0,
+          "total": null,
+          "note": "",
+          "by_programme": 0,
+          "by_title": 0,
+          "by_both": 0,
+          "works_known": 0,
+          "listings": 0,
+          "mothers": 0,
+          "columns": {}
+        },
+        {
+          "method": "A/1991/v2",
+          "letter": "A",
+          "url": "https://catalogue.ina.fr/docListe/TV-RADIO?sujets_filter=Sujet&bool_operator=AND&nbLignes=500&base_label=TVNAT&ti=D%C3%A9code+pas+Bunny+1991",
+          "found": 0,
+          "total": null,
+          "note": "",
+          "by_programme": 0,
+          "by_title": 0,
+          "by_both": 0,
+          "works_known": 0,
+          "listings": 0,
+          "mothers": 0,
+          "columns": {}
+        },
+        {
+          "method": "A/1992/v0",
+          "letter": "A",
+          "url": "https://catalogue.ina.fr/docListe/TV-RADIO?sujets_filter=Sujet&bool_operator=AND&nbLignes=500&base_label=TVNAT&tiprog=D%C3%A9code+pas+Bunny&ti=1992",
+          "found": 0,
+          "total": null,
+          "note": "",
+          "by_programme": 0,
+          "by_title": 0,
+          "by_both": 0,
+          "works_known": 0,
+          "listings": 0,
+          "mothers": 0,
+          "columns": {}
+        },
+        {
+          "method": "A/1992/v2",
+          "letter": "A",
+          "url": "https://catalogue.ina.fr/docListe/TV-RADIO?sujets_filter=Sujet&bool_operator=AND&nbLignes=500&base_label=TVNAT&ti=D%C3%A9code+pas+Bunny+1992",
+          "found": 0,
+          "total": null,
+          "note": "",
+          "by_programme": 0,
+          "by_title": 0,
+          "by_both": 0,
+          "works_known": 0,
+          "listings": 0,
+          "mothers": 0,
+          "columns": {}
+        },
+        {
+          "method": "A/1993/v0",
+          "letter": "A",
+          "url": "https://catalogue.ina.fr/docListe/TV-RADIO?sujets_filter=Sujet&bool_operator=AND&nbLignes=500&base_label=TVNAT&tiprog=D%C3%A9code+pas+Bunny&ti=1993",
+          "found": 0,
+          "total": null,
+          "note": "",
+          "by_programme": 0,
+          "by_title": 0,
+          "by_both": 0,
+          "works_known": 0,
+          "listings": 0,
+          "mothers": 0,
+          "columns": {}
+        },
+        {
+          "method": "A/1993/v2",
+          "letter": "A",
+          "url": "https://catalogue.ina.fr/docListe/TV-RADIO?sujets_filter=Sujet&bool_operator=AND&nbLignes=500&base_label=TVNAT&ti=D%C3%A9code+pas+Bunny+1993",
+          "found": 0,
+          "total": null,
+          "note": "",
+          "by_programme": 0,
+          "by_title": 0,
+          "by_both": 0,
+          "works_known": 0,
+          "listings": 0,
+          "mothers": 0,
+          "columns": {}
+        },
+        {
+          "method": "C/Canal+/1990",
+          "letter": "C",
+          "url": "https://catalogue.ina.fr/docListe/TV-RADIO/?base_label=TVNAT&sujets_filter=Sujet&ch=Canal%2B&tiprog=D%C3%A9code+pas+Bunny&bool_operator=AND&tri=score1&nbLignes=500&ti=1990",
+          "found": 0,
+          "total": null,
+          "note": "",
+          "by_programme": 0,
+          "by_title": 0,
+          "by_both": 0,
+          "works_known": 0,
+          "listings": 0,
+          "mothers": 0,
+          "columns": {}
+        },
+        {
+          "method": "C/Canal+/1991",
+          "letter": "C",
+          "url": "https://catalogue.ina.fr/docListe/TV-RADIO/?base_label=TVNAT&sujets_filter=Sujet&ch=Canal%2B&tiprog=D%C3%A9code+pas+Bunny&bool_operator=AND&tri=score1&nbLignes=500&ti=1991",
+          "found": 0,
+          "total": null,
+          "note": "",
+          "by_programme": 0,
+          "by_title": 0,
+          "by_both": 0,
+          "works_known": 0,
+          "listings": 0,
+          "mothers": 0,
+          "columns": {}
+        },
+        {
+          "method": "C/Canal+/1992",
+          "letter": "C",
+          "url": "https://catalogue.ina.fr/docListe/TV-RADIO/?base_label=TVNAT&sujets_filter=Sujet&ch=Canal%2B&tiprog=D%C3%A9code+pas+Bunny&bool_operator=AND&tri=score1&nbLignes=500&ti=1992",
+          "found": 0,
+          "total": null,
+          "note": "",
+          "by_programme": 0,
+          "by_title": 0,
+          "by_both": 0,
+          "works_known": 0,
+          "listings": 0,
+          "mothers": 0,
+          "columns": {}
+        },
+        {
+          "method": "C/Canal+/1993",
+          "letter": "C",
+          "url": "https://catalogue.ina.fr/docListe/TV-RADIO/?base_label=TVNAT&sujets_filter=Sujet&ch=Canal%2B&tiprog=D%C3%A9code+pas+Bunny&bool_operator=AND&tri=score1&nbLignes=500&ti=1993",
+          "found": 0,
+          "total": null,
+          "note": "",
+          "by_programme": 0,
+          "by_title": 0,
+          "by_both": 0,
+          "works_known": 0,
+          "listings": 0,
+          "mothers": 0,
+          "columns": {}
+        }
+      ],
+      "year_profile": {
+        "1994": {
+          "total": 1,
+          "via": {
+            "A": 1
+          },
+          "match": {
+            "both": 1
+          },
+          "works": 0,
+          "known": 0,
+          "need": 1,
+          "mothers": 1
+        },
+        "1995": {
+          "total": 93,
+          "via": {
+            "A": 93
+          },
+          "match": {
+            "both": 93
+          },
+          "works": 0,
+          "known": 0,
+          "need": 93,
+          "mothers": 93
+        },
+        "1996": {
+          "total": 82,
+          "via": {
+            "A": 82
+          },
+          "match": {
+            "both": 82
+          },
+          "works": 0,
+          "known": 0,
+          "need": 82,
+          "mothers": 82
+        }
+      },
       "fetch_mode": "auto",
       "programme_works": [],
       "years": [
@@ -7956,7 +8233,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 58
         },
         {
           "year": 1991,
@@ -7977,7 +8254,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 58
         },
         {
           "year": 1992,
@@ -7998,7 +8275,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 58
         },
         {
           "year": 1993,
@@ -8019,88 +8296,100 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 58
         },
         {
           "year": 1994,
-          "indexed": 0,
-          "cached": 0,
-          "current": 0,
+          "indexed": 1,
+          "cached": 1,
+          "current": 1,
           "outdated": 0,
-          "with_elements": 0,
+          "with_elements": 1,
           "empty": 0,
           "remaining": 0,
-          "elements": 0,
-          "days": 0,
+          "elements": 4,
+          "days": 1,
           "known": 0,
-          "need": 0,
-          "works": 0,
-          "via": {},
-          "match": {},
-          "coverage": 0.0,
+          "need": 1,
+          "via": {
+            "A": 1
+          },
+          "match": {
+            "both": 1
+          },
           "sample": [],
-          "virgin": true,
-          "estimate": 291
+          "works": 0,
+          "coverage": 100.0,
+          "virgin": false,
+          "estimate": 0
         },
         {
           "year": 1995,
-          "indexed": 0,
-          "cached": 0,
-          "current": 0,
+          "indexed": 93,
+          "cached": 93,
+          "current": 93,
           "outdated": 0,
           "with_elements": 0,
-          "empty": 0,
+          "empty": 93,
           "remaining": 0,
           "elements": 0,
           "days": 0,
           "known": 0,
-          "need": 0,
-          "works": 0,
-          "via": {},
-          "match": {},
-          "coverage": 0.0,
+          "need": 93,
+          "via": {
+            "A": 93
+          },
+          "match": {
+            "both": 93
+          },
           "sample": [],
-          "virgin": true,
-          "estimate": 291
+          "works": 0,
+          "coverage": 100.0,
+          "virgin": false,
+          "estimate": 0
         },
         {
           "year": 1996,
-          "indexed": 0,
-          "cached": 0,
-          "current": 0,
+          "indexed": 82,
+          "cached": 82,
+          "current": 82,
           "outdated": 0,
-          "with_elements": 0,
-          "empty": 0,
+          "with_elements": 9,
+          "empty": 73,
           "remaining": 0,
-          "elements": 0,
-          "days": 0,
+          "elements": 9,
+          "days": 9,
           "known": 0,
-          "need": 0,
-          "works": 0,
-          "via": {},
-          "match": {},
-          "coverage": 0.0,
+          "need": 82,
+          "via": {
+            "A": 82
+          },
+          "match": {
+            "both": 82
+          },
           "sample": [],
-          "virgin": true,
-          "estimate": 291
+          "works": 0,
+          "coverage": 100.0,
+          "virgin": false,
+          "estimate": 0
         }
       ],
       "totals": {
-        "indexed": 0,
-        "cached": 0,
-        "current": 0,
+        "indexed": 176,
+        "cached": 176,
+        "current": 176,
         "outdated": 0,
-        "with_elements": 0,
-        "empty": 0,
+        "with_elements": 10,
+        "empty": 166,
         "remaining": 0,
-        "elements": 0,
-        "days": 0,
+        "elements": 13,
+        "days": 10,
         "known": 0,
-        "need": 0,
-        "coverage": 0.0,
+        "need": 176,
+        "coverage": 100.0,
         "works": 0,
-        "virgin": 7,
-        "estimate": 2037
+        "virgin": 4,
+        "estimate": 232
       }
     },
     {
@@ -8136,7 +8425,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1989,
@@ -8157,7 +8446,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1990,
@@ -8178,7 +8467,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1991,
@@ -8199,7 +8488,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1992,
@@ -8220,7 +8509,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1993,
@@ -8241,7 +8530,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1994,
@@ -8262,7 +8551,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1995,
@@ -8283,7 +8572,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1996,
@@ -8304,7 +8593,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         }
       ],
       "totals": {
@@ -8322,7 +8611,7 @@
         "coverage": 0.0,
         "works": 0,
         "virgin": 9,
-        "estimate": 2619
+        "estimate": 2547
       }
     },
     {
@@ -8358,7 +8647,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1988,
@@ -8379,7 +8668,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1989,
@@ -8400,7 +8689,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1990,
@@ -8421,7 +8710,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1991,
@@ -8442,7 +8731,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1992,
@@ -8463,7 +8752,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1993,
@@ -8484,7 +8773,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1994,
@@ -8505,7 +8794,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         }
       ],
       "totals": {
@@ -8523,7 +8812,7 @@
         "coverage": 0.0,
         "works": 0,
         "virgin": 8,
-        "estimate": 2328
+        "estimate": 2264
       }
     },
     {
@@ -9072,7 +9361,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1989,
@@ -9093,7 +9382,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1990,
@@ -9114,7 +9403,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1991,
@@ -9135,7 +9424,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1992,
@@ -9156,7 +9445,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1993,
@@ -9177,7 +9466,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         }
       ],
       "totals": {
@@ -9195,7 +9484,7 @@
         "coverage": 0.0,
         "works": 0,
         "virgin": 6,
-        "estimate": 1746
+        "estimate": 1698
       }
     },
     {
@@ -9231,7 +9520,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1994,
@@ -9252,7 +9541,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1995,
@@ -9273,7 +9562,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1996,
@@ -9294,7 +9583,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1997,
@@ -9315,7 +9604,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1998,
@@ -9336,7 +9625,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1999,
@@ -9357,7 +9646,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         }
       ],
       "totals": {
@@ -9375,7 +9664,7 @@
         "coverage": 0.0,
         "works": 0,
         "virgin": 7,
-        "estimate": 2037
+        "estimate": 1981
       }
     },
     {
@@ -9411,7 +9700,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1990,
@@ -9432,7 +9721,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1991,
@@ -9453,7 +9742,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1992,
@@ -9474,7 +9763,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1993,
@@ -9495,7 +9784,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1994,
@@ -9516,7 +9805,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1995,
@@ -9537,7 +9826,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1996,
@@ -9558,7 +9847,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1997,
@@ -9579,7 +9868,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1998,
@@ -9600,7 +9889,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         }
       ],
       "totals": {
@@ -9618,7 +9907,7 @@
         "coverage": 0.0,
         "works": 0,
         "virgin": 10,
-        "estimate": 2910
+        "estimate": 2830
       }
     },
     {
@@ -9654,7 +9943,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1991,
@@ -9675,7 +9964,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1992,
@@ -9696,7 +9985,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1993,
@@ -9717,7 +10006,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1994,
@@ -9738,7 +10027,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1995,
@@ -9759,7 +10048,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1996,
@@ -9780,7 +10069,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         }
       ],
       "totals": {
@@ -9798,7 +10087,7 @@
         "coverage": 0.0,
         "works": 0,
         "virgin": 7,
-        "estimate": 2037
+        "estimate": 1981
       }
     },
     {
@@ -9834,7 +10123,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1991,
@@ -9855,7 +10144,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1992,
@@ -9876,7 +10165,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1993,
@@ -9897,7 +10186,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1994,
@@ -9918,7 +10207,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1995,
@@ -9939,7 +10228,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1996,
@@ -9960,7 +10249,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         }
       ],
       "totals": {
@@ -9978,7 +10267,7 @@
         "coverage": 0.0,
         "works": 0,
         "virgin": 7,
-        "estimate": 2037
+        "estimate": 1981
       }
     },
     {
@@ -10014,7 +10303,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1994,
@@ -10035,7 +10324,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1995,
@@ -10056,7 +10345,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1996,
@@ -10077,7 +10366,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         }
       ],
       "totals": {
@@ -10095,7 +10384,7 @@
         "coverage": 0.0,
         "works": 0,
         "virgin": 4,
-        "estimate": 1164
+        "estimate": 1132
       }
     },
     {
@@ -10515,7 +10804,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1995,
@@ -10536,7 +10825,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1996,
@@ -10557,7 +10846,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         }
       ],
       "totals": {
@@ -10575,7 +10864,7 @@
         "coverage": 0.0,
         "works": 0,
         "virgin": 3,
-        "estimate": 873
+        "estimate": 849
       }
     },
     {
@@ -10611,7 +10900,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1988,
@@ -10632,7 +10921,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1989,
@@ -10653,7 +10942,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1990,
@@ -10674,7 +10963,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1991,
@@ -10695,7 +10984,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         }
       ],
       "totals": {
@@ -10713,7 +11002,7 @@
         "coverage": 0.0,
         "works": 0,
         "virgin": 5,
-        "estimate": 1455
+        "estimate": 1415
       }
     },
     {
@@ -10749,7 +11038,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1991,
@@ -10770,7 +11059,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1992,
@@ -10791,7 +11080,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1993,
@@ -10812,7 +11101,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1994,
@@ -10833,7 +11122,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1995,
@@ -10854,7 +11143,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1996,
@@ -10875,7 +11164,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1997,
@@ -10896,7 +11185,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1998,
@@ -10917,7 +11206,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1999,
@@ -10938,7 +11227,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         }
       ],
       "totals": {
@@ -10956,7 +11245,7 @@
         "coverage": 0.0,
         "works": 0,
         "virgin": 10,
-        "estimate": 2910
+        "estimate": 2830
       }
     },
     {
@@ -10992,7 +11281,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1988,
@@ -11013,7 +11302,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1989,
@@ -11034,7 +11323,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1990,
@@ -11055,7 +11344,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1991,
@@ -11076,7 +11365,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1992,
@@ -11097,7 +11386,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1993,
@@ -11118,7 +11407,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1994,
@@ -11139,7 +11428,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1995,
@@ -11160,7 +11449,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1996,
@@ -11181,7 +11470,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         }
       ],
       "totals": {
@@ -11199,7 +11488,7 @@
         "coverage": 0.0,
         "works": 0,
         "virgin": 10,
-        "estimate": 2910
+        "estimate": 2830
       }
     },
     {
@@ -11235,7 +11524,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1988,
@@ -11256,7 +11545,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1989,
@@ -11277,7 +11566,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1990,
@@ -11298,7 +11587,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1991,
@@ -11319,7 +11608,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1992,
@@ -11340,7 +11629,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1993,
@@ -11361,7 +11650,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1994,
@@ -11382,7 +11671,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1995,
@@ -11403,7 +11692,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1996,
@@ -11424,7 +11713,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1997,
@@ -11445,7 +11734,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         }
       ],
       "totals": {
@@ -11463,7 +11752,7 @@
         "coverage": 0.0,
         "works": 0,
         "virgin": 11,
-        "estimate": 3201
+        "estimate": 3113
       }
     },
     {
@@ -11499,7 +11788,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1992,
@@ -11520,7 +11809,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1993,
@@ -11541,7 +11830,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1994,
@@ -11562,7 +11851,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1995,
@@ -11583,7 +11872,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1996,
@@ -11604,7 +11893,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1997,
@@ -11625,7 +11914,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         }
       ],
       "totals": {
@@ -11643,7 +11932,7 @@
         "coverage": 0.0,
         "works": 0,
         "virgin": 7,
-        "estimate": 2037
+        "estimate": 1981
       }
     },
     {
@@ -11679,7 +11968,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1996,
@@ -11700,7 +11989,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1997,
@@ -11721,7 +12010,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1998,
@@ -11742,7 +12031,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         }
       ],
       "totals": {
@@ -11760,7 +12049,7 @@
         "coverage": 0.0,
         "works": 0,
         "virgin": 4,
-        "estimate": 1164
+        "estimate": 1132
       }
     },
     {
@@ -11796,7 +12085,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1996,
@@ -11817,7 +12106,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1997,
@@ -11838,7 +12127,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1998,
@@ -11859,7 +12148,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1999,
@@ -11880,7 +12169,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         }
       ],
       "totals": {
@@ -11898,7 +12187,7 @@
         "coverage": 0.0,
         "works": 0,
         "virgin": 5,
-        "estimate": 1455
+        "estimate": 1415
       }
     },
     {
@@ -12552,7 +12841,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1971,
@@ -12573,7 +12862,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1972,
@@ -12594,7 +12883,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1973,
@@ -12615,7 +12904,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1974,
@@ -12636,7 +12925,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1975,
@@ -12657,7 +12946,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1976,
@@ -12678,7 +12967,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1977,
@@ -12699,7 +12988,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1978,
@@ -12720,7 +13009,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1979,
@@ -12741,7 +13030,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1980,
@@ -12762,7 +13051,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1981,
@@ -12783,7 +13072,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1982,
@@ -12804,7 +13093,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1983,
@@ -12825,7 +13114,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1984,
@@ -12846,7 +13135,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1985,
@@ -12867,7 +13156,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1986,
@@ -12888,7 +13177,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1987,
@@ -12909,7 +13198,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1988,
@@ -12930,7 +13219,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1989,
@@ -12951,7 +13240,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1990,
@@ -12972,7 +13261,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1991,
@@ -12993,7 +13282,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1992,
@@ -13014,7 +13303,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1993,
@@ -13035,7 +13324,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1994,
@@ -13056,7 +13345,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1995,
@@ -13077,7 +13366,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1996,
@@ -13098,7 +13387,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1997,
@@ -13119,7 +13408,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1998,
@@ -13140,7 +13429,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         },
         {
           "year": 1999,
@@ -13161,7 +13450,7 @@
           "coverage": 0.0,
           "sample": [],
           "virgin": true,
-          "estimate": 291
+          "estimate": 283
         }
       ],
       "totals": {
@@ -13179,7 +13468,7 @@
         "coverage": 0.0,
         "works": 0,
         "virgin": 30,
-        "estimate": 8730
+        "estimate": 8490
       }
     },
     {
@@ -15330,21 +15619,21 @@
     }
   ],
   "totals": {
-    "indexed": 29347,
-    "cached": 29189,
-    "current": 29189,
+    "indexed": 29523,
+    "cached": 29365,
+    "current": 29365,
     "outdated": 0,
-    "with_elements": 25961,
-    "empty": 3386,
+    "with_elements": 25971,
+    "empty": 3552,
     "remaining": 158,
-    "elements": 41752,
-    "days": 8387,
+    "elements": 41765,
+    "days": 8397,
     "known": 21016,
-    "need": 8331,
+    "need": 8507,
     "coverage": 99.5,
     "works": 2718,
-    "virgin": 209,
-    "estimate": 53830
+    "virgin": 206,
+    "estimate": 50697
   },
   "queue": [
     {
@@ -15473,14 +15762,14 @@
     {
       "program": "Cabou Cadin",
       "year": 1985,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 2
     },
     {
       "program": "Cabou Cadin",
       "year": 1986,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 2
     },
@@ -15494,7 +15783,7 @@
     {
       "program": "Cabou Cadin",
       "year": 1987,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 2
     },
@@ -15515,7 +15804,7 @@
     {
       "program": "Cabou Cadin",
       "year": 1988,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 2
     },
@@ -15543,14 +15832,14 @@
     {
       "program": "Le Disney Channel",
       "year": 1988,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 2
     },
     {
       "program": "Cabou Cadin",
       "year": 1989,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 2
     },
@@ -15578,14 +15867,14 @@
     {
       "program": "Le Disney Channel",
       "year": 1989,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 2
     },
     {
       "program": "Cabou Cadin",
       "year": 1990,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 2
     },
@@ -15606,14 +15895,14 @@
     {
       "program": "Le Disney Channel",
       "year": 1990,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 2
     },
     {
       "program": "Cabou Cadin",
       "year": 1991,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 2
     },
@@ -15634,14 +15923,14 @@
     {
       "program": "Le Disney Channel",
       "year": 1991,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 2
     },
     {
       "program": "Cabou Cadin",
       "year": 1992,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 2
     },
@@ -15662,14 +15951,14 @@
     {
       "program": "Le Disney Channel",
       "year": 1992,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 2
     },
     {
       "program": "Cabou Cadin",
       "year": 1993,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 2
     },
@@ -15683,189 +15972,189 @@
     {
       "program": "Le Disney Channel",
       "year": 1993,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 2
     },
     {
       "program": "Les Minikeums",
       "year": 1993,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 2
     },
     {
       "program": "Le Disney Channel",
       "year": 1994,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 2
     },
     {
       "program": "Les Minikeums",
       "year": 1994,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 2
     },
     {
       "program": "Le Disney Channel",
       "year": 1995,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 2
     },
     {
       "program": "Les Minikeums",
       "year": 1995,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 2
     },
     {
       "program": "Le Disney Channel",
       "year": 1996,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 2
     },
     {
       "program": "Les Minikeums",
       "year": 1996,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 2
     },
     {
       "program": "Les Minikeums",
       "year": 1997,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 2
     },
     {
       "program": "Les Minikeums",
       "year": 1998,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 2
     },
     {
       "program": "Les Minikeums",
       "year": 1999,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 2
     },
     {
       "program": "FR3 jeunesse",
       "year": 1970,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1971,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1972,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1973,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1974,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1975,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1976,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1977,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1978,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1979,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1980,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1981,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1982,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1983,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1984,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1985,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
@@ -15879,28 +16168,28 @@
     {
       "program": "Le réveil des babalous",
       "year": 1986,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Canaille Peluche",
       "year": 1986,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1986,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Le réveil des babalous",
       "year": 1987,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
@@ -15914,14 +16203,14 @@
     {
       "program": "Canaille Peluche",
       "year": 1987,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Debout les enfants",
       "year": 1987,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
@@ -15935,42 +16224,42 @@
     {
       "program": "Graffi'6",
       "year": 1987,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Multitop",
       "year": 1987,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1987,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Le réveil des babalous",
       "year": 1988,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Canaille Peluche",
       "year": 1988,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Debout les enfants",
       "year": 1988,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
@@ -15984,294 +16273,294 @@
     {
       "program": "Télétaz",
       "year": 1988,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Graffi'6",
       "year": 1988,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Multitop",
       "year": 1988,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1988,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Le réveil des babalous",
       "year": 1989,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Canaille Peluche",
       "year": 1989,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Debout les enfants",
       "year": 1989,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Télétaz",
       "year": 1989,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Disney Parade",
       "year": 1989,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Graffi'6",
       "year": 1989,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Multitop",
       "year": 1989,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1989,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Le réveil des babalous",
       "year": 1990,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Canaille Peluche",
       "year": 1990,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Décode pas Bunny",
       "year": 1990,
-      "remaining": 291,
+      "remaining": 58,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Debout les enfants",
       "year": 1990,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Télétaz",
       "year": 1990,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Disney Parade",
       "year": 1990,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Disney Club",
       "year": 1990,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Graffi'6",
       "year": 1990,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "M6 Kid",
       "year": 1990,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Multitop",
       "year": 1990,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1990,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Le réveil des babalous",
       "year": 1991,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Canaille Peluche",
       "year": 1991,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Décode pas Bunny",
       "year": 1991,
-      "remaining": 291,
+      "remaining": 58,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Debout les enfants",
       "year": 1991,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Télétaz",
       "year": 1991,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Disney Parade",
       "year": 1991,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Disney Club",
       "year": 1991,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Graffi'6",
       "year": 1991,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "M6 Kid",
       "year": 1991,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Multitop",
       "year": 1991,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1991,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Canaille Peluche",
       "year": 1992,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Décode pas Bunny",
       "year": 1992,
-      "remaining": 291,
+      "remaining": 58,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Debout les enfants",
       "year": 1992,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Télétaz",
       "year": 1992,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Disney Parade",
       "year": 1992,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Disney Club",
       "year": 1992,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "M6 Kid",
       "year": 1992,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Multitop",
       "year": 1992,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
@@ -16285,231 +16574,210 @@
     {
       "program": "FR3 jeunesse",
       "year": 1992,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Canaille Peluche",
       "year": 1993,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Décode pas Bunny",
       "year": 1993,
-      "remaining": 291,
+      "remaining": 58,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Debout les enfants",
       "year": 1993,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Télétaz",
       "year": 1993,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Disney Parade",
       "year": 1993,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Disney Club",
       "year": 1993,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "M6 Kid",
       "year": 1993,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Multitop",
       "year": 1993,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1993,
-      "remaining": 291,
-      "virgin": true,
-      "priority": 3
-    },
-    {
-      "program": "Décode pas Bunny",
-      "year": 1994,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Debout les enfants",
       "year": 1994,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Disney Parade",
       "year": 1994,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Disney Club",
       "year": 1994,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "M6 Kid",
       "year": 1994,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Multitop",
       "year": 1994,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1994,
-      "remaining": 291,
-      "virgin": true,
-      "priority": 3
-    },
-    {
-      "program": "Décode pas Bunny",
-      "year": 1995,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Disney Parade",
       "year": 1995,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Disney Club",
       "year": 1995,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "M6 Kid",
       "year": 1995,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Multitop",
       "year": 1995,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1995,
-      "remaining": 291,
-      "virgin": true,
-      "priority": 3
-    },
-    {
-      "program": "Décode pas Bunny",
-      "year": 1996,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Disney Parade",
       "year": 1996,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Disney Club",
       "year": 1996,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "M6 Kid",
       "year": 1996,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Multitop",
       "year": 1996,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1996,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Disney Parade",
       "year": 1997,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "M6 Kid",
       "year": 1997,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1997,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Disney Parade",
       "year": 1998,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
@@ -16523,14 +16791,14 @@
     {
       "program": "M6 Kid",
       "year": 1998,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1998,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
@@ -16544,301 +16812,301 @@
     {
       "program": "M6 Kid",
       "year": 1999,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "FR3 jeunesse",
       "year": 1999,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 3
     },
     {
       "program": "Salut les Musclés",
       "year": 1987,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Salut les Musclés",
       "year": 1988,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Salut les Musclés",
       "year": 1989,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Club Mini",
       "year": 1990,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Salut les Musclés",
       "year": 1990,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Club Mini",
       "year": 1991,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Salut les Musclés",
       "year": 1991,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Premiers baisers",
       "year": 1991,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Club Mini",
       "year": 1992,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Salut les Musclés",
       "year": 1992,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Premiers baisers",
       "year": 1992,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Club Mini",
       "year": 1993,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "À tout Spip",
       "year": 1993,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Salut les Musclés",
       "year": 1993,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Premiers baisers",
       "year": 1993,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Club Mini",
       "year": 1994,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "À tout Spip",
       "year": 1994,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Chalu Maureen",
       "year": 1994,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Salut les Musclés",
       "year": 1994,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Premiers baisers",
       "year": 1994,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Club Mini",
       "year": 1995,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "À tout Spip",
       "year": 1995,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Chalu Maureen",
       "year": 1995,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Salut les Musclés",
       "year": 1995,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Premiers baisers",
       "year": 1995,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Les années fac",
       "year": 1995,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Cellulo",
       "year": 1995,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Club Mini",
       "year": 1996,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "À tout Spip",
       "year": 1996,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Chalu Maureen",
       "year": 1996,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Salut les Musclés",
       "year": 1996,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Premiers baisers",
       "year": 1996,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Les années fac",
       "year": 1996,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Cellulo",
       "year": 1996,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Salut les Musclés",
       "year": 1997,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Premiers baisers",
       "year": 1997,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Les années fac",
       "year": 1997,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Cellulo",
       "year": 1997,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Les années fac",
       "year": 1998,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Cellulo",
       "year": 1998,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     },
     {
       "program": "Cellulo",
       "year": 1999,
-      "remaining": 291,
+      "remaining": 283,
       "virgin": true,
       "priority": 4
     }
@@ -16847,13 +17115,13 @@
     "advice": [
       "2 émission(s) sans chaîne : méthode B inactive. Renseigne-la dans 🎯 Cibles.",
       "21016 entrée(s) portent déjà leur œuvre depuis la liste : aucune fiche à télécharger. La moisson est acquise dans data/ina/listings/.",
-      "720 notice(s) en prose : œuvres citées extraites au niveau émission, pas au niveau jour.",
-      "209 couple(s) jamais indexés — ≈ 53830 entrées estimées."
+      "726 notice(s) en prose : œuvres citées extraites au niveau émission, pas au niveau jour.",
+      "206 couple(s) jamais indexés — ≈ 50697 entrées estimées."
     ],
     "outdated": 0,
-    "virgin": 209,
+    "virgin": 206,
     "known": 21016,
-    "prose": 720,
+    "prose": 726,
     "orphans": 1
   }
 }
